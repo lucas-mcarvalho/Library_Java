@@ -1,0 +1,6 @@
+com/lib/library/repository/bookRepository.class
+com/lib/library/LibraryApplication.class
+com/lib/library/models/Book.class
+com/lib/library/controllers/bookController.class
+com/lib/library/services/bookService.class
+com/lib/library/services/exceptions/bookException.class
