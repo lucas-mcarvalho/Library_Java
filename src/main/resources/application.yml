@@ -1,0 +1,24 @@
+application:
+  name: library
+
+datasource:
+  url: jdbc:mysql://mysql:3306/library?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+  #url: jdbc:postgresql://localhost:5432/course
+  username: root
+  password: 123
+  driver-class-name: com.mysql.cj.jdbc.Driver
+  #driver-class-name: org.postgresql.Driver
+
+jpa:
+  database-platform: org.hibernate.dialect.PostgreSQLDialect
+  hibernate:
+    ddl-auto: none
+  show-sql: true
+flyway:
+  enabled: false
+server:
+  port: 8080
+api:
+  security:
+    token:
+      secret: ${JWT_SECRET:my-secret-key}
